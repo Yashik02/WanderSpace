@@ -10,7 +10,7 @@ import { WishlistPage } from "./pages/WishlistPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 import { AuthPage } from "./pages/AuthPage";
 import { RequireAuth } from "./hooks/useAuth";
- 
+
 export default function App() {
     return (
         <div className="app-container">
@@ -40,8 +40,8 @@ export default function App() {
                             </RequireAuth>
                         }
                     />
-                    <Route path="/wishlist" element={<WishlistPage />} />
-                    <Route path="*" element={<NotFoundPage />} />
+                    <Route path="/wishlist" element={<Wishlistpage />} />
+                    <Route path="*" element={<NotFoundpage />} />
                 </Routes>
             </main>
 
@@ -49,3 +49,4 @@ export default function App() {
         </div>
     );
 }
+// Router functions for better navigation
