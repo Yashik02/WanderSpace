@@ -63,5 +63,3 @@ export async function run(
     const result = await pool.query(toPostgresPlaceholders(sql), params);
     return { affectedRows: result.rowCount ?? 0 };
 }
-
-// END

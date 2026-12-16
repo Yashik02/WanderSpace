@@ -1,4 +1,5 @@
 -- WanderSpace sample data for Supabase Postgres.
+
 -- Demo accounts for sample listing ownership.
 -- Password for all three accounts: TestAccount123!
 INSERT INTO auth.users (

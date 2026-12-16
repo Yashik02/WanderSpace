@@ -7,7 +7,7 @@ and filter listings, view ratings and reviews, and save favorites. Authenticated
 hosts can create, edit, and delete their own listings.
 
 ## Features
- 
+
 - Responsive React single-page application with client-side routing.
 - Search by title, location, country, or category.
 - Category filtering and sorting by price or rating.

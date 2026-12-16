@@ -8,7 +8,7 @@ import reviewsRouter from "./server/routes/reviews";
 import authRouter from "./server/routes/auth";
 
 const PORT = Number(process.env.PORT) || 3000;
- 
+
 async function startServer() {
     const requiredEnvironment = [
         "DATABASE_URL",

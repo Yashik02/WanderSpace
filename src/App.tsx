@@ -40,8 +40,8 @@ export default function App() {
                             </RequireAuth>
                         }
                     />
-                    <Route path="/wishlist" element={<Wishlistpage />} />
-                    <Route path="*" element={<NotFoundpage />} />
+                    <Route path="/wishlist" element={<WishlistPage />} />
+                    <Route path="*" element={<NotFoundPage />} />
                 </Routes>
             </main>
 
@@ -49,4 +49,3 @@ export default function App() {
         </div>
     );
 }
-// Router functions for better navigation
